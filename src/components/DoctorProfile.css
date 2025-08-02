@@ -1,0 +1,150 @@
+/* Base layout */
+.doctor-profile-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  background: #f9fafc;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Doctor Info Section */
+.doctor-info {
+  flex: 1 1 300px;
+  max-width: 400px;
+  text-align: center;
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.doctor-info:hover {
+  transform: translateY(-5px);
+}
+
+.doctor-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 5px solid #e1eaff;
+}
+
+.doctor-name {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 10px 0;
+  color: #2c3e50;
+}
+
+.doctor-specialization {
+  font-size: 18px;
+  color: #5d6d7e;
+  margin-bottom: 10px;
+}
+
+.availability {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-top: 12px;
+}
+
+.available {
+  background-color: #e9fbe9;
+  color: #28a745;
+  border: 1px solid #b4e6b4;
+}
+
+.unavailable {
+  background-color: #ffe8e8;
+  color: #d63031;
+  border: 1px solid #f5b5b5;
+}
+
+/* Slot Section */
+.doctor-slots {
+  flex: 1 1 400px;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.slots-title {
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #dfe6e9;
+  padding-bottom: 8px;
+}
+
+.slot-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.slot-item {
+  background: #eef3fb;
+  padding: 10px 16px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.slot-item:hover {
+  background: #d0e2ff;
+}
+
+/* Book Button */
+.book-button {
+  margin-top: 20px;
+  background-color: #3a86ff;
+  color: white;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+.book-button:hover {
+  background-color: #265ccf;
+}
+
+/* Back Button */
+.back-button {
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #3a86ff;
+  cursor: pointer;
+  margin-bottom: 20px;
+  padding-left: 10px;
+  text-decoration: underline;
+}
+
+.back-button:hover {
+  color: #265ccf;
+}
+
+/* Not Found */
+.not-found {
+  font-size: 24px;
+  font-weight: bold;
+  color: #d63031;
+  text-align: center;
+  padding: 40px;
+}
